@@ -1,0 +1,96 @@
+.sld{--v:#7c3aed;--p:#ec4899;--ink:#1e0f3a;--mut:#6b5b8a;position:fixed;inset:0;font:16px/1.6 Figtree,sans-serif;color:var(--ink);background:#faf5ff;overflow:hidden}
+.sld *{box-sizing:border-box;margin:0}
+.sld a{color:inherit;text-decoration:none}
+.sld button{font:inherit}
+.sld h1,.sld h2,.sld h3,.sld .brand,.sld .big,.sld .lno,.sld .nums b,.sld .links b{font-family:Syne,sans-serif}
+.sld .hd{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 28px;gap:16px}
+.sld .brand{display:flex;gap:10px;align-items:center;border:0;background:none;cursor:pointer;font-size:19px;font-weight:700;color:var(--ink)}
+.sld .brand span{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--v),var(--p));display:grid;place-items:center;color:#fff}
+.sld .dots{display:flex;gap:6px;background:rgba(255,255,255,.7);backdrop-filter:blur(10px);padding:6px;border-radius:99px;border:1px solid rgba(124,58,237,.15)}
+.sld .dots button{border:0;background:none;display:flex;gap:8px;align-items:center;padding:6px 10px;border-radius:99px;cursor:pointer;color:var(--mut);font-weight:600;font-size:13px;transition:.35s}
+.sld .dots i{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.4;transition:.3s}
+.sld .dots span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .4s}
+.sld .dots button.on{background:var(--ink);color:#fff;padding:6px 14px}
+.sld .dots button.on i{opacity:1;background:var(--p)}
+.sld .dots button.on span{max-width:110px}
+.sld .arr{display:flex;gap:8px}
+.sld .arr button{width:42px;height:42px;border-radius:50%;border:2px solid var(--ink);background:#fff;cursor:pointer;font-size:18px;transition:.2s;color:var(--ink)}
+.sld .arr button:hover:not(:disabled){background:var(--ink);color:#fff;transform:scale(1.08)}
+.sld .arr button:disabled{opacity:.3;cursor:default}
+.sld .count{position:fixed;left:28px;bottom:22px;z-index:20;font-weight:600;color:var(--mut);font-size:14px}
+.sld .count b{font:800 28px Syne;color:var(--v)}
+.sld .track{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.sld .track::-webkit-scrollbar{display:none}
+.sld .slide{flex:none;width:100vw;height:100%;scroll-snap-align:start;position:relative;overflow:hidden;display:flex}
+.sld .s0{background:radial-gradient(circle at 80% 20%,#f5d0fe,transparent 50%),radial-gradient(circle at 10% 90%,#c4b5fd,transparent 50%),#faf5ff}
+.sld .s1{background:linear-gradient(135deg,#ede9fe,#fce7f3)}
+.sld .s2{background:linear-gradient(135deg,#fce7f3,#e0e7ff)}
+.sld .s3{background:linear-gradient(135deg,#e0e7ff,#f3e8ff)}
+.sld .s4{background:linear-gradient(135deg,var(--ink),#4c1d95)}
+.sld .body{position:relative;width:100%;max-width:1100px;margin:auto;padding:100px 40px 70px;max-height:100%;overflow-y:auto;scrollbar-width:thin}
+.sld .big{position:absolute;right:30px;top:60px;font-size:clamp(120px,22vw,300px);font-weight:800;line-height:1;color:rgba(124,58,237,.1);pointer-events:none;transform:translateX(120px);opacity:0;transition:.9s cubic-bezier(.2,.8,.2,1)}
+.sld .on .big{transform:none;opacity:1}
+.sld .it{opacity:0;transform:translateY(34px)}
+.sld .on .it{animation:sldUp .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d,0)*110ms + .15s)}
+@keyframes sldUp{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.sld .hero{text-align:left}
+.sld .kick{display:inline-block;font-weight:700;color:var(--v);background:#fff;padding:5px 16px;border-radius:99px;font-size:14px;border:1px solid #ddd6fe}
+.sld .hero h1{font-size:clamp(48px,9vw,120px);line-height:.95;letter-spacing:-.04em;margin:20px 0}
+.sld .hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--v),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sld .lead{font-size:20px;color:var(--mut);max-width:540px}
+.sld .find{display:flex;gap:8px;max-width:540px;margin:26px 0;background:#fff;border-radius:99px;padding:7px;box-shadow:0 20px 40px -26px var(--v);border:1px solid #ddd6fe}
+.sld .find input{flex:1;min-width:0;border:0;outline:0;font:inherit;padding:0 20px;background:none;color:var(--ink)}
+.sld .find button{border:0;background:linear-gradient(110deg,var(--v),var(--p));color:#fff;font-weight:700;padding:12px 28px;border-radius:99px;cursor:pointer;transition:.25s}
+.sld .find button:hover{transform:scale(1.06)}
+.sld .nums{display:flex;gap:34px;flex-wrap:wrap}
+.sld .nums b{display:block;font-size:40px;color:var(--v);line-height:1.1}
+.sld .nums span{color:var(--mut);font-size:14px}
+.sld h2{font-size:clamp(40px,6vw,76px);letter-spacing:-.03em;line-height:1;margin-bottom:22px}
+.sld .lno{font-size:clamp(28px,5.4vw,70px);font-weight:800;letter-spacing:.02em;word-break:break-all;background:linear-gradient(90deg,var(--v),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:8px}
+.sld .ok{display:inline-block;background:#dcfce7;color:#166534;font-weight:700;font-size:14px;padding:4px 16px;border-radius:99px}
+.sld .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:26px}
+.sld .grid>div{background:rgba(255,255,255,.75);border:1px solid #ddd6fe;border-radius:18px;padding:16px 20px}
+.sld dt{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--v);font-weight:700}
+.sld dd{font-weight:600}
+.sld .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;max-width:760px}
+.sld .pc{background:#fff;border-radius:30px;padding:30px;display:grid;gap:3px;justify-items:start;box-shadow:0 30px 50px -34px var(--v);border:1px solid #ddd6fe}
+.sld .pc h3{font-size:24px}
+.sld .pc p{color:var(--mut)}
+.sld .pc small{color:var(--mut);word-break:break-all}
+.sld .pc .ok{margin:8px 0}
+.sld .av{width:86px;height:86px;border-radius:30px;background:linear-gradient(135deg,var(--v),var(--p));color:#fff;display:grid;place-items:center;font:800 28px Syne;margin-bottom:10px;transform:rotate(-8deg)}
+.sld .tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sld .tools input{border:1px solid #ddd6fe;background:#fff;border-radius:99px;padding:10px 20px;font:inherit;min-width:240px;outline:0;color:var(--ink)}
+.sld .chips{display:flex;gap:6px;flex-wrap:wrap}
+.sld .chips button{border:1px solid #ddd6fe;background:#fff;padding:6px 14px;border-radius:99px;cursor:pointer;font-weight:600;font-size:13px;color:var(--mut);transition:.2s}
+.sld .chips button.on{background:var(--v);border-color:var(--v);color:#fff}
+.sld .meds{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.sld .med{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.85);border:1px solid #ddd6fe;border-radius:16px;padding:11px 14px;transition:.25s}
+.sld .med:hover{transform:translateY(-3px);border-color:var(--v)}
+.sld .med i{font-style:normal;font-size:22px}
+.sld .med div{flex:1;min-width:0;line-height:1.25}
+.sld .med b{display:block;font-size:15px}
+.sld .med small{color:var(--mut)}
+.sld .med em{font-style:normal;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:#dcfce7;color:#166534;white-space:nowrap}
+.sld .med.low em{background:#fef3c7;color:#b45309}
+.sld .med.out em{background:#fee2e2;color:#b91c1c}
+.sld .empty{color:var(--mut)}
+.sld .note{margin-top:14px;color:var(--mut);font-size:14px}
+.sld .s4{color:#fff}
+.sld .s4 h2{color:#fff}
+.sld .s4 .big{color:rgba(255,255,255,.07)}
+.sld .links{display:grid;gap:14px;max-width:760px}
+.sld .links>*{display:block;border-bottom:1px solid rgba(255,255,255,.2);padding:14px 0;transition:.3s}
+.sld .links a:hover{padding-left:16px;border-color:var(--p)}
+.sld .links small{display:block;color:#c4b5fd;text-transform:uppercase;letter-spacing:.14em;font-size:12px}
+.sld .links b{font-size:clamp(20px,3.4vw,40px);font-weight:700;word-break:break-word}
+.sld .fin{margin-top:34px;color:#c4b5fd;font-size:14px}
+@media(max-width:820px){.sld .dots span{display:none}
+.sld .dots button.on{padding:6px 10px}
+.sld .hd{padding:12px 14px}
+.sld .brand{font-size:0}
+.sld .brand span{font-size:16px}
+.sld .body{padding:90px 20px 70px}
+.sld .count{display:none}
+.sld .arr button{width:36px;height:36px}
+}
